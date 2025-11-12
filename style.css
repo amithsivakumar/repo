@@ -1,0 +1,81 @@
+/* Use Google Font */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header styling */
+header {
+  background-color: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+/* Profile image and intro */
+.intro {
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.intro img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+/* Hover zoom effect */
+.intro img:hover {
+  transform: scale(1.05);
+}
+
+/* Hobbies section */
+.hobbies {
+  max-width: 600px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.hobbies h2 {
+  text-align: center;
+  color: #4a90e2;
+}
+
+.hobbies ul {
+  list-style-type: square;
+  padding-left: 40px;
+}
+
+/* Link styling */
+.link {
+  text-align: center;
+  margin: 20px;
+}
+
+a {
+  color: #4a90e2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+a:hover {
+  color: #2c5ea8;
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+}
